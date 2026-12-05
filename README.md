@@ -166,12 +166,12 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `doi` | object |  |
+| `doi` | null |  |
 | `url` | string |  |
 | `title` | string |  |
 | `authors[]` | object[] |  |
 | `authors[].name` | string |  |
-| `authors[].affiliation` | object |  |
+| `authors[].affiliation` | null |  |
 | `comment` | string |  |
 | `pdf_url` | string |  |
 | `updated` | string |  |
@@ -320,7 +320,7 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `results[]` | object[] |  |
-| `results[].doi` | object |  |
+| `results[].doi` | null |  |
 | `results[].url` | string |  |
 | `results[].title` | string |  |
 | `results[].authors[]` | object[] |  |
