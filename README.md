@@ -15,8 +15,8 @@ Use it for technology watch, research monitoring, competitive analysis or feedin
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [arXiv Paper API](#arxiv-paper-api) | `/v2/arxiv/paper` | 1 | Fetch one arXiv paper by id or by an abs, pdf, or html URL. |
-| [arXiv Search API](#arxiv-search-api) | `/v2/arxiv/search` | 1 | Search arXiv papers by keyword, author query such as au |
+| [arXiv Paper API](#arxiv-paper-api) | `/v2/arxiv/paper` | 100 | Fetch one arXiv paper by id or by an abs, pdf, or html URL. |
+| [arXiv Search API](#arxiv-search-api) | `/v2/arxiv/search` | 100 | Search arXiv papers by keyword, author query such as au |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one arXiv paper by id or by an abs, pdf, or html URL.
 
-`GET | POST https://api.piloterr.com/v2/arxiv/paper` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/arxiv/paper` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -187,7 +187,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search arXiv papers by keyword, author query such as au:einstein, or arXiv id. A paper URL returns 400. Page through results when the match count is large.
 
-`GET | POST https://api.piloterr.com/v2/arxiv/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/arxiv/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -383,7 +383,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/arxiv/paper` **1**, `/v2/arxiv/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/arxiv/paper` **100**, `/v2/arxiv/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the arXiv API return?
 
