@@ -9,14 +9,14 @@
 The **Piloterr arXiv Scraper API** lets you extract public data from arXiv as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **arXiv Paper API** — Fetch one arXiv paper by id or by an abs, pdf, or html URL.
-- **arXiv Search API** — Search arXiv papers by keyword, author query such as au:einstein, or arXiv id.
+- **arXiv Search API** — arXiv search API: search arXiv papers by keyword, fielded query such as au:einstein, or arXiv id, with paginated results when there are many matches.
 
 Use it for technology watch, research monitoring, competitive analysis or feeding AI and analytics pipelines.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [arXiv Paper API](#arxiv-paper-api) | `/v2/arxiv/paper` | 100 | Fetch one arXiv paper by id or by an abs, pdf, or html URL. |
-| [arXiv Search API](#arxiv-search-api) | `/v2/arxiv/search` | 100 | Search arXiv papers by keyword, author query such as au |
+| [arXiv Search API](#arxiv-search-api) | `/v2/arxiv/search` | 100 | arXiv search API |
 
 ## Table of contents
 
@@ -185,7 +185,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## arXiv Search API
 
-Search arXiv papers by keyword, author query such as au:einstein, or arXiv id. A paper URL returns 400. Page through results when the match count is large.
+arXiv search API: search arXiv papers by keyword, fielded query such as au:einstein, or arXiv id, with paginated results when there are many matches.
 
 `GET | POST https://api.piloterr.com/v2/arxiv/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
